@@ -28,6 +28,10 @@ The project focuses on making job searching more convenient, reducing repetitive
 | Jooble | Requires API credentials |
 | Company Career Boards | Requires configuration |
 
+### API Reference
+
+- JSearch API: https://www.openwebninja.com/api/jsearch
+
 Some integrations require API credentials or additional configuration to retrieve job listings.
 
 ## Technology Stack
