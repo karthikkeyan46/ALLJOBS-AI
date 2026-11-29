@@ -104,4 +104,5 @@ This project is intended for educational, development, and personal use. Licensi
 
 ---
 
+
 **ALLJOBS AI — Simplifying the job search process through a unified browser extension.**
