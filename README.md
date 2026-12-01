@@ -1,6 +1,6 @@
 # ALLJOBS AI
 
-**A unified job search browser extension designed to bring job opportunities from multiple sources into one place.**
+**A unified job search browser extension ,designed to bring job opportunities from multiple sources into one place.**
 
 ## Overview
 
